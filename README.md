@@ -1,6 +1,5 @@
-fluxmanch26, Metal Fendrikov
-Likes to reprogram phones
-Likes to build Android ROM's for LeEco Le 2
+fluxmanch26, Nikita Fendrikov
+I like to gaming on my ultra mega peecee
 Pronouns - He/Him
 
 <!---
